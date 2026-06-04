@@ -15,4 +15,4 @@ jobs:
       with:
         # Optional. Post a issue comment just before closing a pull request.
         comment: "Congratulations! You have completed the lab. Closing for maintainence purpose."
-        github_token: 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
+        github_token: ${{ secrets.TOKEN }}
